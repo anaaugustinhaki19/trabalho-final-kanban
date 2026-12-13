@@ -1,0 +1,145 @@
+body { /*aplica um estilo geral pra pagina toda */
+    font-family: Arial;
+    background-color: #FFF1E4;
+    padding: 20px;
+    color: #333333;
+}
+
+h1 { /*titulo principal*/
+    text-align: center;
+    color: #333333;
+}
+
+h2 {
+    text-align: center;
+    color: #333333;
+    margin-top: 30px;
+}
+
+form { /*formulario*/
+    background-color: #FFD6DC;
+    padding: 20px;
+    width: 600px;
+    max-width: 100%;
+    margin: auto;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+input, textarea, select { /*altera os campos*/
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+textarea {
+    min-height: 80px;
+}
+
+button { /*muda botao*/
+    background-color: #CB7087;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 3px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/*quadro Kanban */
+.quadro-kanban {
+    display: flex; /*deixas as 3 colunas lado a lado*/
+    gap: 20px; /*espaço entre as colunas*/
+    margin-top: 20px;
+}
+
+/*colunas */
+.coluna {
+    background-color: #EDBECA;
+    padding: 15px;
+    border-radius: 10px;
+    width: 33%;
+    min-height: 300px;
+    box-sizing: border-box;
+    border: 2px dotted #CB7087;
+}
+
+.coluna h3 {
+    text-align: center;
+    color: #333333;
+}
+
+/*cartões das tarefas*/
+.cartao {
+    background-color: #FFF1E4;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px #EDBECA;
+    overflow-wrap: break-word;/*quebra palavras grandes para nao ultrapassar os limites do cartao*/
+}
+
+.cartao h4 {
+    margin-top: 0;
+}
+
+/*cores para identificars prioridades */
+.prioridade-baixa {
+    border-left: 6px solid green;
+    padding-left: 8px;
+}
+
+.prioridade-media {
+    border-left: 6px solid orange;
+    padding-left: 8px;
+}
+
+.prioridade-alta {
+    border-left: 6px solid red;
+    padding-left: 8px;
+}
+
+/*grafico de pizza*/
+.area-grafico {
+    background-color: #FFD6DC;
+    width: 400px;
+    max-width: 100%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+/* Adaptação para telas menores */
+
+@media (max-width: 700px) {
+
+    .quadro-kanban {
+        flex-direction: column;
+    }
+
+    .coluna {
+        width: auto;
+    }
+
+    body {
+        padding: 10px;
+    }
+}
+
+/* fontes dos títulos */
+h1, h2, h3 {
+    font-family: Georgia, serif;
+}
+
+/* fonte dos cartões */
+.cartao {
+    font-family: Arial, sans-serif;
+}
+
